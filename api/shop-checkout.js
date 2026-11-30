@@ -59,6 +59,8 @@ module.exports = async (req, res) => {
     const session = await stripe("POST", "/checkout/sessions", {
       mode: "payment",
       locale: "en-GB",
+      // Physical goods sold by us: Stripe's Managed Payments (Stripe as seller) is on by default on this account and must be off here.
+      managed_payments: { enabled: "false" },
       success_url: `${base}/cbd-thanks.html?order={CHECKOUT_SESSION_ID}`,
       cancel_url: `${base}/cbd.html#shop`,
       line_items: Object.fromEntries(lineItems.map((li, i) => [i, li])),
