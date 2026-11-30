@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /cbd-thanks.html
 
 Sitemap: https://www.primeoriginsglobal.org/sitemap.xml

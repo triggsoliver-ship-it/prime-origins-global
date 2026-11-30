@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CBD & Wellness — Nature's Root & Better Aromatherapy | Prime Origins Global</title>
-<meta name="description" content="CBD and terpene-wellness ranges from partner brands Nature's Root and Better Aromatherapy, carried by Prime Origins. Retail, gift and wholesale shown separately.">
+<title>Shop CBD — Vape E-liquids, Balms & Oils | Prime Origins Global</title>
+<meta name="description" content="Buy CBD vape e-liquids, balms and FSA-listed CBD oils and capsules from Prime Origins, dispatched by UK partners. 18+ only. Plus the wellness ranges we carry from Nature's Root and Better Aromatherapy.">
 <link rel="canonical" href="https://www.primeoriginsglobal.org/cbd.html">
 <meta property="og:title" content="CBD & Wellness | Prime Origins Global">
 <meta property="og:description" content="The CBD and terpene-wellness ranges we carry from partner brands Nature's Root and Better Aromatherapy.">
@@ -23,6 +23,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/ecosystem.css">
+<link rel="stylesheet" href="assets/shop.css">
 <style>
 /* CBD catalogue — scoped */
 .cat-brand{margin-top:46px}
@@ -73,9 +74,24 @@
   <div class="wrap">
     <span class="crumb"><a href="/">Home</a> / CBD</span>
     <h1>CBD &amp; <span class="gold-em">Wellness</span></h1>
-    <p>The CBD and terpene-wellness ranges Prime Origins carries from two partner brands: Nature's Root and Better Aromatherapy.</p>
+    <p>Shop CBD vape e-liquids, balms and FSA-listed oils, sent out by our UK partners. Below the shop: the wellness ranges we carry from Nature's Root and Better Aromatherapy.</p>
   </div>
 </div>
+
+<section id="shop" class="shop" aria-labelledby="shopTitle">
+  <div class="wrap">
+    <div class="shop-head">
+      <div>
+        <span class="label">Shop · UK delivery</span>
+        <h2 id="shopTitle">Shop <span class="gold-em">CBD</span></h2>
+        <p>Vape e-liquids, balms and CBD oils and capsules on the FSA list. Paid securely by card and dispatched by our UK fulfilment partners. For adults 18 and over.</p>
+      </div>
+    </div>
+    <div class="shop-filters" id="shopFilters" role="group" aria-label="Filter products"></div>
+    <div class="shop-grid" id="shopGrid" aria-live="polite"><p class="shop-msg">Loading the shop…</p></div>
+    <p class="shop-legal">18+ only. We don't sell CBD flower, hash or other plant material. CBD oils and capsules are only listed if they're on the Food Standards Agency's list of CBD products for England and Wales; don't take more than the label says, and speak to your doctor first if you're pregnant, breastfeeding or on medication. CBD products are not medicines and aren't intended to diagnose, treat, cure or prevent any disease.</p>
+  </div>
+</section>
 
 <section id="main">
   <div class="wrap">
@@ -93,6 +109,24 @@
   <a class="btn primary rv d2" href="/#partner">Partner With Us <span class="arr" aria-hidden="true">&rarr;</span></a>
 </div>
 
+<button type="button" class="basket-btn" id="basketBtn" aria-haspopup="dialog">Basket</button>
+<dialog class="basket" id="basket" aria-labelledby="basketTitle">
+  <form class="bk" method="dialog">
+    <div class="bkh"><h2 id="basketTitle">Your basket</h2><button type="button" class="x" aria-label="Close basket">×</button></div>
+    <ul class="bkl"></ul>
+    <div class="bkf">
+      <div class="tot"><span>Products</span><span data-sub>£0.00</span></div>
+      <div class="tot"><span>Tracked UK delivery</span><span data-del>—</span></div>
+      <div class="tot big"><span>Total</span><span data-total>£0.00</span></div>
+      <p class="note" data-free></p>
+      <label class="age"><input type="checkbox" id="over18"> <span>I confirm I'm 18 or over.</span></label>
+      <p class="err" role="alert"></p>
+      <button type="submit" class="go">Checkout</button>
+      <p class="note">You'll pay on a secure card page. Your order is sent out by our UK fulfilment partner.</p>
+    </div>
+  </form>
+</dialog>
+
 <button class="totop" id="totop" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
 <footer>
@@ -109,6 +143,7 @@
 
 <script src="assets/site.js"></script>
 <script src="/assets/ecosystem.js" defer></script>
+<script src="/assets/shop.js" defer></script>
 <script>
 (function(){
   var STORES=[

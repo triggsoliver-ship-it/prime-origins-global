@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order received | Prime Origins Global</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.thanks{min-height:70vh;display:flex;align-items:center;padding:160px 0 80px}
+.thanks .box{max-width:620px}
+.thanks h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.1;margin:16px 0 14px}
+.thanks p{color:#D9D3C4;margin-bottom:12px}
+.thanks .btn{margin-top:14px}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <nav class="nav">
+    <a class="logo" href="/"><img src="/assets/img/logo.png" alt="Prime Origins" width="32" height="32" decoding="async"><span>PRIME ORIGINS <span class="global">GLOBAL</span></span></a>
+  </nav>
+</header>
+<section class="thanks">
+  <div class="wrap"><div class="box">
+    <span class="label">Order received</span>
+    <h1>Thank you. Your order is <span class="gold-em">in.</span></h1>
+    <p>Your payment went through and a receipt is on its way to your email. We've passed your order to our UK fulfilment partner, who will send it to the address you gave.</p>
+    <p id="ref" hidden>Your order reference: <b></b></p>
+    <p>Questions about your order? Email <a href="mailto:oliver@primeorigins.org">oliver@primeorigins.org</a> with your order reference.</p>
+    <a class="btn primary" href="/cbd.html#shop">Back to the shop</a>
+  </div></div>
+</section>
+<script>try{localStorage.removeItem('po_cbd_basket_v1');}catch(e){}
+var m=/[?&]order=([A-Za-z0-9_]+)/.exec(location.search);if(m){var r=document.getElementById('ref');r.querySelector('b').textContent=m[1].slice(-8).toUpperCase();r.hidden=false;}</script>
+</body>
+</html>
