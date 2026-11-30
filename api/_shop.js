@@ -1,6 +1,8 @@
 /**
  * CBD drop-ship shop: suppliers, the legal filter, pricing and the live catalogue.
- * Shared by /api/shop-catalogue, /api/shop-checkout and /api/shop-webhook (files starting with "_" are not routes).
+ * Shared by /api/shop-catalogue and /api/shop-checkout (files starting with "_" are not routes).
+ * Paid orders: Stripe sends them to https://primeorigins.org/api/shop/stripe-webhook, which emails the order
+ * (address, items, cost, margin) and, once SUPPLIER_EMAIL_<ID> is set there, the drop-ship order to the supplier.
  *
  * How the money works: we sell at the supplier's own price plus our markup. When a customer pays, the order
  * (with their delivery address) goes to the supplier, who posts it to the customer. We keep the difference.

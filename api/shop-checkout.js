@@ -49,7 +49,7 @@ module.exports = async (req, res) => {
           product_data: {
             name: `${item.title}${variant.title ? ` – ${variant.title}` : ""}`.slice(0, 250),
             images: item.image && /^https:\/\//.test(item.image) ? { 0: item.image } : undefined,
-            metadata: { supplier: item.supplier, key: item.key, variant_id: variant.id, cost_pence: String(cost) },
+            metadata: { supplier: item.supplier, supplier_name: supplier.name, supplier_domain: supplier.domain, key: item.key, variant_id: variant.id, cost_pence: String(cost) },
           },
         },
       });
