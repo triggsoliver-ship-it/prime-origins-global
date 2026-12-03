@@ -11,9 +11,10 @@
     {name:'Prime Origins', role:'Operations, commerce &amp; provenance', url:'https://primeorigins.org/'},
     {name:'Prime Origins Atlas', role:'Carbon &amp; environmental markets', url:'https://primeoriginsatlas.org/'},
     {name:'TerraFi', role:'Asset finance &amp; digital securities', url:'https://terrafi.me/'},
-    {name:'Greenback', role:'Digital-dollar settlement', url:'https://gnbk.app/'}
+    {name:'Greenback', role:'Digital-dollar settlement', url:'https://gnbk.app/'},
+    {name:'Light House', role:'US cannabis capital &amp; recovery', url:'https://light-house.si/'}
   ];
-  var FOOT_BLURB = 'Prime Origins Global connects the group’s operating strategy, international development and specialist platforms across operations, provenance, environmental markets, asset finance and settlement.';
+  var FOOT_BLURB = 'Prime Origins Global connects the group’s operating strategy, international development and specialist platforms across operations, provenance, environmental markets, asset finance, settlement and US cannabis capital and recovery.';
   var NOTE = 'The names shown describe a public brand architecture, not a corporate structure. Each platform operates under its own terms, and availability of services varies by platform and jurisdiction.';
 
   // stylesheet (idempotent)
